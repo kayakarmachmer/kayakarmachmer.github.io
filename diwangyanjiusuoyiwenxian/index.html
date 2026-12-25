@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>帝王研究所_帝王文化研究机构_古籍典藏与历史研究</title>
+<meta name="description" content="帝王研究所专注帝王文化、宫廷制度与古籍典藏研究，提供历史文献解读、学术专题、典藏展陈与公众讲座，呈现可信的帝王文化内容。">
+<meta name="keywords" content="帝王研究所,帝王文化,宫廷制度,古籍典藏,历史研究">
+<meta property="og:title" content="帝王研究所_帝王文化研究机构_古籍典藏与历史研究">
+<meta property="og:description" content="帝王研究所专注帝王文化、宫廷制度与古籍典藏研究，提供历史文献解读、学术专题、典藏展陈与公众讲座。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c2b45'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23d9a441' font-family='serif'%3E帝%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "帝王研究所",
+  "alternateName": "Dìwáng Research Institute",
+  "description": "帝王研究所是一家专注帝王文化、宫廷制度与古籍典藏的研究机构，开展文献整理、学术专题、典藏展陈与公众教育。",
+  "url": "https://www.diwang-inst.org/",
+  "logo": "https://www.diwang-inst.org/logo.png",
+  "foundingDate": "2009",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "北京",
+    "addressRegion": "北京市",
+    "streetAddress": "东城区典藏路18号",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-10-8888-0000",
+    "contactType": "研究咨询",
+    "availableLanguage": ["zh-CN"]
+  },
+  "sameAs": [
+    "https://www.diwang-inst.org/library",
+    "https://www.diwang-inst.org/lectures"
+  ]
+}
+</script>
+<style>
+:root{
+  --primary:#1c2b45;
+  --primary-deep:#12203a;
+  --accent:#c8963e;
+  --accent-soft:#e8c98a;
+  --teal:#2f6f6a;
+  --bg:#f4f6fa;
+  --surface:#ffffff;
+  --ink:#1f2a3d;
+  --muted:#5d6b82;
+  --line:#dde3ee;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,32,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.5px;}
+h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,2rem);}
+h3{font-size:clamp(1.08rem,.95rem + .5vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:2px;color:var(--primary-deep);}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(145deg,var(--primary),#2c3f63);color:var(--accent-soft);
+  font-size:1.15rem;box-shadow:inset 0 0 0 1px rgba(232,201,138,.45);
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(28,43,69,.08);color:var(--primary-deep);outline:none;}
+nav.main a:active{background:rgba(200,150,62,.22);}
+.tools{display:flex;align-items:center;gap:.5rem;}
+.search-box{
+  display:flex;align-items:center;gap:.35rem;
+  background:var(--surface);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .4rem .3rem .8rem;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;width:min(38vw,9rem);color:var(--ink);outline:none;
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--primary);color:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;transition:background .2s,transform .15s;
+}
+.search-box button:hover{background:var(--accent);color:#141f33;}
+.search-box button:active{transform:scale(.95);}
+.burger{
+  display:none;width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:var(--surface);cursor:pointer;position:relative;
+}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--primary);transition:.25s;}
+.burger span:nth-child(1){top:13px;}
+.burger span:nth-child(2){top:19px;}
+.burger span:nth-child(3){top:25px;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef2f8;
+  background:
+    linear-gradient(120deg,rgba(15,26,45,.94) 0%,rgba(24,40,68,.86) 55%,rgba(47,111,106,.72) 100%),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:3px;color:var(--accent-soft);
+  border:1px solid rgba(232,201,138,.5);border-radius:999px;padding:.2rem .9rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.4vw,3rem);color:#fff;margin-bottom:.5em;}
+.hero h1 em{font-style:normal;color:var(--accent-soft);}
+.hero p{color:#d3dcec;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#17223a;}
+.btn-primary:hover{background:var(--accent-soft);box-shadow:0 8px 22px rgba(200,150,62,.35);transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;}
+.stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1rem .9rem;text-align:center;backdrop-filter:blur(4px);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,1rem + 1vw,1.9rem);color:var(--accent-soft);}
+.stat span{font-size:.82rem;color:#cfd9ea;letter-spacing:1px;}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .kicker{font-size:.82rem;letter-spacing:3px;color:var(--accent);font-weight:700;}
+.section-head p{color:var(--muted);}
+.alt{background:linear-gradient(180deg,#ffffff,#f1f4fa);}
+
+/* about / pillars */
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.pillar{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;transition:transform .2s,box-shadow .25s,border-color .2s;
+}
+.pillar::before{
+  content:"";position:absolute;top:1.4rem;left:0;width:4px;height:26px;border-radius:0 4px 4px 0;
+  background:linear-gradient(var(--accent),var(--teal));
+}
+.pillar:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(200,150,62,.5);}
+.pillar h3{font-size:1.1rem;padding-left:.8rem;}
+.pillar p{font-size:.92rem;color:var(--muted);margin:0 0 .6rem;padding-left:.8rem;}
+.pillar .num{padding-left:.8rem;font-size:.78rem;letter-spacing:2px;color:var(--teal);}
+
+/* article grid */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:var(--surface);color:var(--muted);
+  border-radius:999px;padding:.35rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--primary-deep);}
+.chip.active{background:var(--primary);color:#fff;border-color:var(--primary);}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e7ecf5;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:1px;color:var(--teal);background:rgba(47,111,106,.1);border-radius:6px;padding:.12rem .55rem;align-self:flex-start;}
+.card-body h3{font-size:1.06rem;margin:0;}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);}
+.like-btn{
+  border:1px solid var(--line);background:transparent;border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.82rem;color:var(--muted);padding:.28rem .75rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--primary-deep);}
+.like-btn.liked{background:rgba(200,150,62,.16);border-color:var(--accent);color:#8a6312;font-weight:700;}
+.like-btn:active{transform:scale(.94);}
+.fav-btn{
+  border:0;background:transparent;cursor:pointer;font-size:1rem;color:#b9c3d4;transition:transform .18s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.15);}
+.fav-btn.on{color:var(--accent);}
+.empty-hint{display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);}
+.empty-hint.show{display:block;}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 list-style:none;list-style:none;border-left:2px solid var(--line);margin-left:.6rem;}
+.timeline li{position:relative;padding:0 0 1.6rem 1.6rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--surface);border:3px solid var(--accent);
+}
+.timeline .year{font-weight:800;color:var(--primary-deep);font-size:1.02rem;letter-spacing:1px;}
+.timeline p{font-size:.92rem;color:var(--muted);margin:.15rem 0 0;}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.faq-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;font-family:inherit;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--primary-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:rgba(28,43,69,.04);}
+.faq-q .ico{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:rgba(200,150,62,.2);color:#8a6312;display:grid;place-items:center;font-size:.85rem;transition:transform .25s;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--accent);color:#17223a;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;}
+.faq-a-inner{padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--muted);}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(120deg,var(--primary-deep),#26405f 60%,var(--teal));
+  color:#eaf0f8;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);position:relative;overflow:hidden;
+}
+.cta::before{
+  content:"帝";position:absolute;right:-.5rem;bottom:-3.2rem;font-size:clamp(8rem,20vw,15rem);
+  color:rgba(255,255,255,.06);font-weight:800;line-height:1;
+}
+.cta h2{color:#fff;}
+.cta p{color:#cfdaea;max-width:40em;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;position:relative;z-index:2;}
+.cta-form input{
+  flex:1 1 220px;padding:.75rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.1);color:#fff;font-family:inherit;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:#b8c6da;}
+.cta-form input:focus{border-color:var(--accent-soft);background:rgba(255,255,255,.16);}
+.form-note{font-size:.85rem;color:var(--accent-soft);margin-top:.6rem;min-height:1.4em;}
+
+/* footer */
+footer.site{background:var(--primary-deep);color:#b9c6da;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;letter-spacing:1px;}
+footer a:hover{color:var(--accent-soft);}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer li{margin-bottom:.45rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#93a3bb;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--primary-deep);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:90;transition:transform .32s ease;opacity:0;
+  pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:48px;height:48px;border-radius:50%;
+  border:0;background:var(--primary);color:var(--accent-soft);cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.28s;z-index:80;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent);color:#141f33;}
+
+:focus-visible{outline:3px solid rgba(200,150,62,.7);outline-offset:2px;}
+
+@media (max-width:1024px){
+  .pillars{grid-template-columns:repeat(2,1fr);}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .hero .wrap{grid-template-columns:1fr;}
+  .hero-stats{max-width:520px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .burger{display:block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  nav.main.open{max-height:420px;}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.1rem;}
+  nav.main a{display:block;padding:.7rem .8rem;border-radius:10px;}
+  .search-box input{width:36vw;}
+  .cards{grid-template-columns:1fr;}
+  .faq-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .timeline{margin-left:.2rem;}
+}
+@media (max-width:480px){
+  .pillars{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .search-box{display:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="帝王研究所 首页">
+      <span class="mark" aria-hidden="true">帝</span>
+      <span>帝王研究所</span>
+    </a>
+
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">机构简介</a></li>
+        <li><a href="#research">研究专题</a></li>
+        <li><a href="#archive">典藏与年谱</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+
+    <div class="tools">
+      <form class="search-box" id="searchForm" role="search">
+        <label class="sr-only" for="searchInput">搜索研究专题</label>
+        <input id="searchInput" type="search" placeholder="检索专题…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">帝王文化 · 制度研究 · 古籍典藏</span>
+        <h1 id="heroTitle">帝王研究所：<em>以文献为据</em>的帝王文化研究平台</h1>
+        <p>帝王研究所自二〇〇九年成立以来，持续开展帝王文化、宫廷制度、礼制沿革与古籍典藏的整理与研究工作。我们以版本校勘为基础，以制度分析为方法，向学界与公众提供可核查、可追溯的研究成果与展陈内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#research">浏览研究专题</a>
+          <a class="btn btn-ghost" href="#archive">查看典藏年谱</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="机构数据概览">
+        <div class="stat"><strong>17</strong><span>年持续研究</span></div>
+        <div class="stat"><strong>2.6万</strong><span>册古籍典藏</span></div>
+        <div class="stat"><strong>380+</strong><span>公开专题报告</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT · 机构简介</span>
+        <h2 id="aboutTitle">帝王研究所的研究方向与学术准则</h2>
+        <p>帝王研究所围绕帝制时代的历史语境展开工作，设有文献校勘、制度研究、礼制与宫廷生活、公众教育四个方向。所有结论以原始文献与考古材料为依据，对存疑之处保留说明，不以演绎代替证据。</p>
+      </div>
+
+      <div class="pillars">
+        <article class="pillar">
+          <span class="num">01 / 文献校勘</span>
+          <h3>版本比勘与释读</h3>
+          <p>以影印本、活字本、抄本互相参校，建立差异对照表，为帝王硃批、诏令与起居注研究提供稳定的文本基础。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">02 / 制度研究</span>
+          <h3>职官与奏议体系</h3>
+          <p>梳理内阁、六部与军机处的文书流转路径，分析决策链条如何塑造帝制时代的治理结构与运行效率。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">03 / 礼制生活</span>
+          <h3>宫廷仪节与日常</h3>
+          <p>复原登极、祭天、册封等仪节的时序与器物配置，并以服饰、饮食与寝居材料呈现宫廷生活的真实质感。</p>
+        </article>
+        <article class="pillar">
+          <span class="num">04 / 公众教育</span>
+          <h3>讲座与展陈</h3>
+          <p>面向高校、博物馆与公众开展专题讲座与典藏展陈，把研究结论转化为可理解、可验证的公共知识。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="research" aria-labelledby="researchTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">RESEARCH · 研究专题</span>
+        <h2 id="researchTitle">帝王研究所近期专题与成果</h2>
+        <p>下列专题由帝王研究所研究团队与外部合作学者共同完成，可按领域筛选，点击标签可查看对应方向的全部条目。</p>
+      </div>
+
+      <div class="filters" id="filters" role="tablist" aria-label="专题筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="制度" role="tab" aria-selected="false">制度</button>
+        <button class="chip" data-cat="礼制" role="tab" aria-selected="false">礼制</button>
+        <button class="chip" data-cat="文献" role="tab" aria-selected="false">文献</button>
+        <button class="chip" data-cat="人物" role="tab" aria-selected="false">人物</button>
+      </div>
+
+      <div class="cards" id="cards">
+        <article class="card" data-cat="制度" data-key="军机处 奏议 决策 文书 职官">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=60" alt="书桌上摊开的奏议手稿与毛笔，用于军机处文书流转研究" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">制度</span>
+            <h3>军机处奏议流转的七日链条</h3>
+            <p>通过比对三百七十余件抄档，还原奏折从进呈、票拟到朱批下发的时间序列，讨论决策效率与文书制度之间的关系。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="42" aria-pressed="false">♡ 赞 <b>42</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼制" data-key="祭天 仪节 登极 器物 宫廷">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1509023464722-18d996393ca8?auto=format&fit=crop&w=800&q=60" alt="古代宫殿檐角与石阶，对应帝制时期祭天仪节的空间复原" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">礼制</span>
+            <h3>祭天仪节的空间复原</h3>
+            <p>结合坛庙建筑尺度与仪注文本，复原祭天当日的队列次序、乐舞节点与器物陈设，呈现礼制如何以空间表达秩序。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="31" aria-pressed="false">♡ 赞 <b>31</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="文献" data-key="诏令 版本 校勘 释读 古籍">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=60" alt="夜间山影与古纸纹理的合成视觉，用于诏令文本校勘专题配图" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">文献</span>
+            <h3>诏令文本的三种异文</h3>
+            <p>以内阁档案、地方志转录与私家文集为对照，揭示同一道诏令在不同载体中的字句差异及其对理解政令边界的意义。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="58" aria-pressed="false">♡ 赞 <b>58</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人物" data-key="明君 治国 评述 年谱 帝王群像">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=60" alt="图书馆书架上的历史典籍，对应帝王年谱与人物评述研究" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">人物</span>
+            <h3>帝王年谱的编撰方法</h3>
+            <p>说明年谱从粉本、长编到定稿的三步流程，并示范如何用起居注与实录互证，避免评价性叙述渗入事实层。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="27" aria-pressed="false">♡ 赞 <b>27</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="制度" data-key="科举 选官 制表 数据 治理">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1506880018603-83d5b814b5a6?auto=format&fit=crop&w=800&q=60" alt="翻开的线装古籍与笔具，用于科举选官制度的数据整理" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">制度</span>
+            <h3>科举榜次的量化观察</h3>
+            <p>整理六百年间一千二百余科榜次数据，从籍贯分布、年龄结构与家族重复率三个维度观察选官体系的长期变化。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="36" aria-pressed="false">♡ 赞 <b>36</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="礼制" data-key="服饰 宫廷生活 册封 仪注">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=60" alt="古典建筑局部雕饰，对应册封仪注与宫廷服饰研究" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">礼制</span>
+            <h3>册封礼中的服饰等级</h3>
+            <p>以十二类册封场合为线索，逐项核对手册、仪注与图像材料，说明补服纹样如何承担身份识别与秩序提示功能。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="24" aria-pressed="false">♡ 赞 <b>24</b></button>
+              <button class="fav-btn" aria-label="收藏该专题" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">未找到匹配的专题，请调整关键词或切换筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="archive" class="alt" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ARCHIVE · 典藏与年谱</span>
+        <h2 id="archiveTitle">帝王研究所的典藏脉络</h2>
+        <p>典藏部按年代、文种与载体三条线索整理文献，形成可供检索的基础书目与图像库。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <span class="year">2009 · 建所</span>
+          <p>帝王研究所于北京东城设立文献整理室，首批入藏影印诏令与地方志转录本共三千余册。</p>
+        </li>
+        <li>
+          <span class="year">2014 · 典藏体系建立</span>
+          <p>确立“年代—文种—载体”三级编目规则，完成第一版《帝王文献典藏总目》，并对外开放预约阅览。</p>
+        </li>
+        <li>
+          <span class="year">2019 · 数字化刊布</span>
+          <p>启动高精度扫描与元数据标注，首批八千余幅图像上线，附带版本说明与使用许可信息。</p>
+        </li>
+        <li>
+          <span class="year">2023 · 器物与图像互证</span>
+          <p>与博物馆系统合作建立礼器图像对照表，把仪注文字与实物照片并置，供研究者交叉校核。</p>
+        </li>
+        <li>
+          <span class="year">2026 · 开放研究计划</span>
+          <p>推出面向高校与独立学者的开放研究计划，提供典藏访问、专题辅导与成果刊布支持。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ · 常见问答</span>
+        <h2 id="faqTitle">关于帝王研究所的常见疑问</h2>
+        <p>以下问题汇总自读者与研究者来信，点击条目可展开查看说明。</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">帝王研究所的资料可以对外查阅吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以。典藏阅览采用预约制，研究者可通过合作咨询入口提交研究方向与使用目的，馆员会在三个工作日内反馈可用的文献范围与阅览安排。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">研究专题的结论如何保证可追溯？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">每篇专题均标注所据文献的题名、版本与收藏地，并附异文对照说明；对尚无定论之处，帝王研究所明确标示为待考，不作推断性结论。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供面向公众的讲座与展陈？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">提供。公众教育部门每季度组织专题讲座与小型典藏展陈，内容围绕制度、礼制与文献释读，通常提前两周公布排期与报名方式。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何与帝王研究所开展学术合作？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可围绕联合课题、典藏共建与成果刊布三种形式展开。请通过页面底部的合作咨询入口提交合作意向与时间安排，我们将安排对应方向的负责人对接。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="contactTitle">订阅帝王研究所专题动态</h2>
+        <p>留下邮箱，即可定期收到帝王研究所新刊专题、典藏开放与研究讲座的通知。我们只发送与研究内容相关的信息，可随时取消。</p>
+        <form class="cta-form" id="subForm">
+          <label class="sr-only" for="email">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入您的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </form>
+        <p class="form-note" id="formNote" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>帝王研究所</h3>
+        <p style="font-size:.9rem">专注帝王文化、宫廷制度与古籍典藏的研究机构，以文献校勘为基础，持续向公众开放研究成果。</p>
+      </div>
+      <div>
+        <h3>研究栏目</h3>
+        <ul>
+          <li><a href="#research">制度研究</a></li>
+          <li><a href="#research">礼制与宫廷</a></li>
+          <li><a href="#research">文献校勘</a></li>
+          <li><a href="#archive">典藏年谱</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>机构信息</h3>
+        <ul>
+          <li><a href="#about">机构简介</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>地址：北京市东城区典藏路18号</li>
+          <li>邮箱：office@diwang-inst.org</li>
+          <li>电话：010-8888-0000</li>
+          <li>开放时间：周一至周五 9:00–17:30</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 帝王研究所 · 保留所有权利</span>
+      <span>帝王文化研究 · 制度 · 礼制 · 古籍典藏</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    nav.classList.toggle('open', !open);
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(cat, keyword){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = (cat === 'all') || card.dataset.cat === cat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var keyOk = !keyword || text.indexOf(keyword) > -1;
+      var ok = catOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat = chip.dataset.cat;
+      applyFilter(currentCat, document.getElementById('searchInput').value.trim().toLowerCase());
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = document.getElementById('searchInput').value.trim().toLowerCase();
+    applyFilter(currentCat, kw);
+    if(kw){
+      var count = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      showToast(count ? '已找到 ' + count + ' 条相关专题' : '没有匹配的专题，请更换关键词');
+    }
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var num = parseInt(btn.dataset.like, 10);
+      var next = liked ? num + 1 : num;
+      btn.dataset.like = String(next);
+      btn.querySelector('b').textContent = next;
+      btn.setAttribute('aria-pressed', String(liked));
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 赞 ';
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', String(on));
+      showToast(on ? '已收藏该专题' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  // 订阅
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var note = document.getElementById('formNote');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      note.textContent = '请填写有效的邮箱地址后再订阅。';
+      return;
+    }
+    note.textContent = '订阅成功，帝王研究所专题动态将发送至 ' + email;
+    document.getElementById('email').value = '';
+    showToast('订阅成功');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 400);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
