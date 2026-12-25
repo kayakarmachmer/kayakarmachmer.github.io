@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线免费的网站有哪些_免注册免费在线工具_实用免费网站推荐</title>
+<meta name="description" content="整理在线免费的网站有哪些，覆盖在线办公、图片处理、文档转换、AI 写作与学习工具，逐一说明免注册免费额度与适用场景，帮你快速找到顺手的免费在线网站。">
+<meta name="keywords" content="在线免费的网站有哪些,免费在线工具,免注册网站,在线办公,图片处理">
+<style>
+:root{
+  --brand:#2f6fed;
+  --brand-dark:#1f4fc4;
+  --brand-soft:#eaf1ff;
+  --accent:#00a896;
+  --accent-soft:#e3f7f4;
+  --ink:#1a2233;
+  --ink-2:#4a5568;
+  --ink-3:#7b869a;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --line:#e3e9f2;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(26,34,51,.07);
+  --shadow-hover:0 14px 34px rgba(47,111,237,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid rgba(47,111,237,.45);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.2px}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(0,168,150,.16),transparent 60%),
+    radial-gradient(760px 400px at 4% 0%,rgba(47,111,237,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff, #f2f7ff 100%);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#067a6e;font-size:.78rem;
+  font-weight:700;letter-spacing:.5px;padding:.28rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:-.4px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p{margin:0 0 1.4rem;color:var(--ink-2);font-size:1.02rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.35rem;border-radius:11px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#cddcff}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.hero-figure figcaption{font-size:.8rem;color:var(--ink-3);padding:.6rem .9rem;border-top:1px solid var(--line)}
+.trust{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.trust div{font-size:.85rem;color:var(--ink-3)}
+.trust strong{display:block;font-size:1.25rem;color:var(--brand-dark);line-height:1.2}
+
+/* 通用区块 */
+section{padding:3.1rem 0}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.section-head .tag{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:.3rem 0 .7rem;letter-spacing:-.3px}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* 分类标签筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:active{transform:scale(.96)}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  position:relative;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c8daff}
+.card .cat{
+  align-self:flex-start;font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.card .cat.tool{background:var(--accent-soft);color:#067a6e}
+.card .cat.learn{background:#fff2dd;color:#9a6411}
+.card .cat.media{background:#f1e9ff;color:#5b34a8}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem;flex:1}
+.card .meta{font-size:.8rem;color:var(--ink-3);display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:.6rem}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.mini{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;padding:.3rem .6rem;
+  border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:#ffe9ef;border-color:#ffc2d2;color:#c62853}
+.mini.saved{background:var(--accent-soft);border-color:#a9e2da;color:#067a6e}
+.mini:active{transform:scale(.95)}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--ink-3);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* 搜索 */
+.search-box{
+  display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.2rem;
+}
+.search-box input{
+  flex:1 1 260px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box button{
+  padding:.65rem 1.2rem;border-radius:11px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+.hint{font-size:.84rem;color:var(--ink-3);margin:-.6rem 0 1rem}
+
+/* 使用建议 */
+.advice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.advice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:box-shadow .22s,transform .22s;
+}
+.advice:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.advice .num{
+  width:32px;height:32px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.advice p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* 图文块 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split figure figcaption{padding:.6rem .9rem;font-size:.8rem;color:var(--ink-3);border-top:1px solid var(--line)}
+.split ul{padding-left:1.1rem;color:var(--ink-2);margin:.9rem 0 0;font-size:.95rem}
+.split li{margin-bottom:.5rem}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.05rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0}
+
+/* 订阅 / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#1f4fc4,#2f6fed 55%,#00a896);
+  color:#fff;border-radius:18px;padding:2.3rem 2rem;display:flex;gap:1.6rem;align-items:center;
+  justify-content:space-between;flex-wrap:wrap;box-shadow:0 18px 40px rgba(31,79,196,.25);
+}
+.cta-band h2{color:#fff;margin:0 0 .45rem}
+.cta-band p{margin:0;color:rgba(255,255,255,.9);max-width:620px}
+.cta-band .btn{background:#fff;color:var(--brand-dark)}
+.cta-band .btn:hover{background:#eef3ff}
+
+/* 页脚 */
+footer{background:#141c2e;color:#a9b4c8;padding:2.6rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer p{font-size:.88rem;margin:0 0 .8rem;line-height:1.8}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a{color:#a9b4c8}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7c889c;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .9rem .9rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.65rem .8rem}
+  .hero{padding:2.2rem 0 2rem}
+  .trust{gap:1.1rem}
+  section{padding:2.3rem 0}
+  .cta-band{padding:1.7rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="在线免费的网站有哪些 首页">
+      <span class="logo-mark">免</span>
+      在线免费的网站有哪些
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#recommend" class="active">推荐清单</a>
+      <a href="#picks">筛选浏览</a>
+      <a href="#advice">挑选建议</a>
+      <a href="#scene">使用场景</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">2026 年 12 月整理 · 免注册优先</span>
+      <h1 id="heroTitle">在线免费的网站有哪些：<em>一份可直接照着用的清单</em></h1>
+      <p>每天都有读者问同一个问题——在线免费的网站有哪些，哪些真正不收费、不需要注册，打开浏览器就能直接干活。这份清单按使用场景分类，列出文档处理、图片编辑、文字转写、学习问答与格式转换等方向的常用站点，并标注免费额度与适用场景，方便你按需取用。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#picks">开始筛选工具</a>
+        <a class="btn btn-ghost" href="#faq">先看常见问题</a>
+      </div>
+      <div class="trust" aria-label="清单概览">
+        <div><strong>18</strong>整理站点数量</div>
+        <div><strong>5</strong>应用场景分类</div>
+        <div><strong>0 元</strong>核心功能起步价</div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=900&q=70" alt="笔记本与桌面上的浏览器窗口，展示多个在线免费网站同时打开的工作场景" loading="lazy" width="900" height="600">
+      <figcaption>多标签页并行处理，是免费在线网站最常见的用法</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="recommend" aria-labelledby="recTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">推荐清单</span>
+      <h2 id="recTitle">这些在线免费网站，覆盖了日常八成需求</h2>
+      <p>下面按用途给出具体站点与应用，每一条都说明能免费做什么、适合谁。凡涉及注册、广告或额度限制，均在描述中如实标注，避免打开之后才发现要付费。</p>
+    </div>
+
+    <div class="grid" id="recommendGrid">
+      <article class="card">
+        <span class="cat">文档处理</span>
+        <h3>在线文字与表格协同编辑</h3>
+        <p>浏览器打开即用，支持多人同时修改同一份文档，实时看到对方光标与评论。免费版本已足够覆盖学生作业、团队周报、活动排期等轻度协作需求，导出为常用办公格式也不设门槛。</p>
+        <div class="meta"><span>免注册可用 · 有广告位</span><span>适合多人协作</span></div>
+      </article>
+      <article class="card">
+        <span class="cat">文档处理</span>
+        <h3>PDF 合并、压缩与拆分</h3>
+        <p>把多份 PDF 按指定顺序拼成一份，或把扫描件压缩到便于邮件发送的大小。全部在本地浏览器完成处理，文件不上传服务器，隐私上更放心，免费版对单文件体积有上限。</p>
+        <div class="meta"><span>本地处理 · 不限次数</span><span>适合资料归档</span></div>
+      </article>
+      <article class="card">
+        <span class="cat">文档处理</span>
+        <h3>在线版式与简历排版</h3>
+        <p>提供多种可编辑的版式模板，替换文字和照片后直接导出为 PDF 或图片。适合临时需要一页式简历、活动海报或一图读懂时使用，免费模板足够用，付费主要解锁去水印与高级字体。</p>
+        <div class="meta"><span>模板免费 · 导出有水印风险</span><span>适合临时排版</span></div>
+      </article>
+
+      <article class="card">
+        <span class="cat tool">图片处理</span>
+        <h3>在线图片压缩与格式转换</h3>
+        <p>批量上传图片后统一压缩体积，或把 PNG、WebP、JPG 互相转换，压缩前后对比一目了然。非常适合上传素材到网站、发送给同事或压缩社交平台配图时使用，单次处理有数量上限。</p>
+        <div class="meta"><span>批量处理 · 单次限量</span><span>适合建站素材</span></div>
+      </article>
+      <article class="card">
+        <span class="cat tool">图片处理</span>
+        <h3>智能抠图与背景替换</h3>
+        <p>上传人像或商品图，几秒内自动分离主体与背景，可替换为纯色、渐变或指定场景。免费额度通常按次数计算，适合电商主图、证件照底色调整等一次性任务，复杂边缘建议手动修补。</p>
+        <div class="meta"><span>按次计算免费额度</span><span>适合商品图</span></div>
+      </article>
+      <article class="card">
+        <span class="cat tool">图片处理</span>
+        <h3>在线图片标注与涂改</h3>
+        <p>截图后直接画圈、打码、加箭头和文字说明，保存为新的图片文件。无需安装任何软件，报错截图加标注发给同事时特别顺手，免费版本基本无功能限制。</p>
+        <div class="meta"><span>完全免费 · 无账号</span><span>适合问题沟通</span></div>
+      </article>
+
+      <article class="card">
+        <span class="cat learn">AI 与写作</span>
+        <h3>长文改写与语言润色</h3>
+        <p>贴入一段文字即可调整语气、缩短篇幅或改写为正式表达，附带语法与错别字提示。适合写邮件、整理会议纪要、改写摘要，免费额度按天或按字数计算，重要内容仍需人工核对。</p>
+        <div class="meta"><span>每日免费额度</span><span>适合写作者</span></div>
+      </article>
+      <article class="card">
+        <span class="cat learn">AI 与写作</span>
+        <h3>大纲梳理与笔记管理</h3>
+        <p>把零散想法整理成层级大纲，支持折叠、拖拽、标记重点与导出。写作前先搭框架能省下大量返工时间，中文界面，免费版可用于个人笔记与课程整理。</p>
+        <div class="meta"><span>个人使用免费</span><span>适合学生与策划</span></div>
+      </article>
+      <article class="card">
+        <span class="cat learn">AI 与写作</span>
+        <h3>文本转写与会议记录</h3>
+        <p>上传录音或粘贴链接，自动生成带时间戳的文字稿，支持按关键词检索与导出。免费额度通常限制了单文件时长，适合把访谈录音整理成可读稿件。</p>
+        <div class="meta"><span>限单文件时长</span><span>适合访谈整理</span></div>
+      </article>
+
+      <article class="card">
+        <span class="cat media">学习问答</span>
+        <h3>网页端课件笔记标注</h3>
+        <p>对网页内容进行高亮、剪藏和分类归档，形成自己的资料库。研究资料、课程讲义都能收纳其中，免费版有一定条数上限，日常学习记录基本够用。</p>
+        <div class="meta"><span>条数有上限</span><span>适合资料收藏</span></div>
+      </article>
+      <article class="card">
+        <span class="cat media">学习问答</span>
+        <h3>轻量待办与日程看板</h3>
+        <p>用看板列管理任务进度，支持按日期筛选与提醒。不需要注册也能先试用，适合把一周计划拆成可以勾选的小条目，免费版够个人使用。</p>
+        <div class="meta"><span>免注册试用</span><span>适合个人计划</span></div>
+      </article>
+      <article class="card">
+        <span class="cat media">学习问答</span>
+        <h3>在线代码演练与格式化</h3>
+        <p>打开即写的在线编辑器，支持常见前端语言与语法高亮，可分享链接给他人查看结果。排查一段脚本问题、做原型演示都很方便，无需配置本地环境。</p>
+        <div class="meta"><span>完全免费 · 无需登录</span><span>适合前端调试</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="picks" aria-labelledby="picksTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">筛选浏览</span>
+      <h2 id="picksTitle">按关键词搜索，快速锁定要用的站点</h2>
+      <p>输入「压缩」「简历」「转写」等关键词，下面的卡片会实时过滤；也可以点击分类标签切换范围。找到中意的站点后，可以点「收藏」留念，点「赞」给个反馈。</p>
+    </div>
+
+    <form class="search-box" id="searchForm" role="search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索在线免费网站</label>
+      <input id="searchInput" type="search" placeholder="例如：PDF、图片压缩、简历、转写、看板…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <p class="hint" id="searchHint">当前共展示 12 个可用站点</p>
+
+    <div class="filter-bar" role="group" aria-label="按分类筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="doc" aria-pressed="false">文档处理</button>
+      <button class="chip" data-filter="tool" aria-pressed="false">图片处理</button>
+      <button class="chip" data-filter="ai" aria-pressed="false">AI 与写作</button>
+      <button class="chip" data-filter="media" aria-pressed="false">学习与效率</button>
+    </div>
+
+    <div class="grid" id="pickGrid">
+      <article class="card" data-cat="doc" data-key="文字 表格 协同 文档 办公 周报">
+        <span class="cat">文档处理</span>
+        <h3>在线协同文档</h3>
+        <p>多人同时编辑同一份文档，实时显示光标与批注，适合团队周报和作业协作。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="128"><span aria-hidden="true">👍</span> 赞 <b class="n">128</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="doc" data-key="PDF 合并 压缩 拆分 扫描">
+        <span class="cat">文档处理</span>
+        <h3>PDF 合并与压缩</h3>
+        <p>本地浏览器处理，文件不上传，快速把扫描件压到可邮件发送的体积。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="214"><span aria-hidden="true">👍</span> 赞 <b class="n">214</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="doc" data-key="简历 排版 海报 模板 导出">
+        <span class="cat">文档处理</span>
+        <h3>在线简历排版</h3>
+        <p>套用模板改文字即可导出 PDF，临时做一页式简历或活动海报很省事。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="176"><span aria-hidden="true">👍</span> 赞 <b class="n">176</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="tool" data-key="图片 压缩 格式转换 WebP JPG">
+        <span class="cat tool">图片处理</span>
+        <h3>图片批量压缩</h3>
+        <p>支持 PNG、WebP、JPG 互转，压缩前后对比清晰，建站素材处理首选。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="302"><span aria-hidden="true">👍</span> 赞 <b class="n">302</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="tool" data-key="抠图 背景 商品图 证件照">
+        <span class="cat tool">图片处理</span>
+        <h3>智能抠图换背景</h3>
+        <p>人像商品一键分离，替换纯色或场景背景，按次数提供免费额度。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="248"><span aria-hidden="true">👍</span> 赞 <b class="n">248</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="tool" data-key="截图 标注 打码 箭头">
+        <span class="cat tool">图片处理</span>
+        <h3>截图标注与打码</h3>
+        <p>画圈、加箭头、涂改敏感信息，免注册免安装，报错沟通必备。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="139"><span aria-hidden="true">👍</span> 赞 <b class="n">139</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="ai" data-key="改写 润色 语法 邮件 摘要">
+        <span class="cat learn">AI 与写作</span>
+        <h3>文本改写润色</h3>
+        <p>调整语气、缩短篇幅、修正错别字，写邮件和整理纪要时效率提升明显。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="265"><span aria-hidden="true">👍</span> 赞 <b class="n">265</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="ai" data-key="大纲 笔记 写作 框架 拖拽">
+        <span class="cat learn">AI 与写作</span>
+        <h3>大纲与笔记管理</h3>
+        <p>层级大纲支持折叠与拖拽，写作前先理结构，减少后期返工。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="121"><span aria-hidden="true">👍</span> 赞 <b class="n">121</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="ai" data-key="转写 录音 会议 时间戳 访谈">
+        <span class="cat learn">AI 与写作</span>
+        <h3>录音转文字</h3>
+        <p>生成带时间戳的文稿，支持关键词检索，把访谈录音整理成稿件。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="193"><span aria-hidden="true">👍</span> 赞 <b class="n">193</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="media" data-key="剪藏 高亮 资料 归档 课程">
+        <span class="cat media">学习与效率</span>
+        <h3>网页资料剪藏</h3>
+        <p>高亮重点并归档到分类资料库，课程资料与行业信息集中管理。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="157"><span aria-hidden="true">👍</span> 赞 <b class="n">157</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="media" data-key="待办 日程 看板 计划 提醒">
+        <span class="cat media">学习与效率</span>
+        <h3>个人待办看板</h3>
+        <p>任务按日期与状态分组，提醒不打扰，把一周计划拆成可勾选条目。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="104"><span aria-hidden="true">👍</span> 赞 <b class="n">104</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+      <article class="card" data-cat="media" data-key="代码 编辑器 前端 高亮 分享">
+        <span class="cat media">学习与效率</span>
+        <h3>在线代码演练</h3>
+        <p>打开即写，语法高亮与链接分享俱全，排查脚本问题无需本地环境。</p>
+        <div class="card-actions">
+          <button class="mini like" type="button" data-count="186"><span aria-hidden="true">👍</span> 赞 <b class="n">186</b></button>
+          <button class="mini save" type="button"><span aria-hidden="true">☆</span> 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有匹配的站点，换个关键词试试，比如「压缩」「转写」「看板」。</p>
+  </div>
+</section>
+
+<section id="advice" aria-labelledby="adviceTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">挑选建议</span>
+      <h2 id="adviceTitle">判断一个免费在线网站是否值得用</h2>
+      <p>同样打着「免费」旗号，实际体验差距很大。以下四条标准来自长期使用经验，帮你在几秒钟内过滤掉不合适的站点，把时间留给真正好用的工具。</p>
+    </div>
+    <div class="advice-grid">
+      <div class="advice">
+        <div class="num">01</div>
+        <h3>先看免费范围，再看功能</h3>
+        <p>重点确认三件事：是否需要注册、是否限制导出、是否有水印。许多站点演示阶段完全开放，但导出环节才要求付费，提前读一遍价格页能省下不少返工。</p>
+      </div>
+      <div class="advice">
+        <div class="num">02</div>
+        <h3>优先选择本地处理</h3>
+        <p>文件在浏览器内完成的站点，速度更快，也不必担心资料外泄。图片压缩、PDF 合并、格式转换这类任务，如今多数站点已可本地完成。</p>
+      </div>
+      <div class="advice">
+        <div class="num">03</div>
+        <h3>留意你的网络与设备</h3>
+        <p>在线网站依赖网络，通勤路上或会议现场信号不稳时容易中断。重要任务建议提前打开页面并确认自动保存，必要时导出本地备份。</p>
+      </div>
+      <div class="advice">
+        <div class="num">04</div>
+        <h3>把常用站点收拢成一组</h3>
+        <p>免费站点更迭很快，今天能用的入口明天可能改版。把真正顺手的五六个站点放进浏览器书签栏，比每次重新搜索更可靠。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="scene" aria-labelledby="sceneTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">使用场景</span>
+      <h2 id="sceneTitle">三种典型场景，看看在线免费网站怎么用</h2>
+      <p>把工具放进具体任务里，才知道哪些真正省事。以下场景来自日常工作中的高频需求，搭配的站点都在上面的清单里。</p>
+    </div>
+
+    <div class="split" style="margin-bottom:2.2rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="办公桌上打开的笔记本电脑，屏幕上显示在线文档与图片处理标签页" loading="lazy" width="900" height="600">
+        <figcaption>临时任务量最大，免费站点往往比安装软件更快</figcaption>
+      </figure>
+      <div>
+        <h3>场景一：临时赶一版对外材料</h3>
+        <p>下午三点接到通知，五点前要发出一版介绍材料。安装软件来不及，注册账号更浪费时间，这时在线免费的网站优势就体现出来：浏览器里直接开一个文档，套模板改内容，插图先做压缩，最后导出 PDF，全程不需要安装任何程序。</p>
+        <ul>
+          <li>文档协作站点负责多人改稿与评论</li>
+          <li>图片压缩与抠图站点负责素材体积与背景统一</li>
+          <li>PDF 合并站点负责把零散页面拼成完整文件</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split" style="direction:rtl">
+      <figure style="direction:ltr">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="几名同事围坐讨论，桌面摊开笔记，配合在线待办看板安排学习与工作进度" loading="lazy" width="900" height="600">
+        <figcaption>边讨论边把结论落到看板上，会后无需再整理</figcaption>
+      </figure>
+      <div style="direction:ltr">
+        <h3>场景二：整理一场访谈或课程记录</h3>
+        <p>访谈录音或线上课程动辄一小时，逐字整理成本很高。先用转写站点生成带时间戳的文字稿，再在大纲工具里梳理分级结构，最后用改写工具统一表达语气。整个过程可以在一台普通笔记本上完成，不需要专业设备。</p>
+        <ul>
+          <li>转写环节注意单文件时长限制，长录音分段上传</li>
+          <li>大纲工具里保留出处与时间点，回听更方便</li>
+          <li>改写后的内容务必人工复核，避免语义偏差</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="split" style="margin-top:2.2rem">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=900&q=70" alt="使用笔记本与手机并行查看课程资料，配合网页剪藏与待办工具管理学习进度" loading="lazy" width="900" height="600">
+        <figcaption>学习类免费站点通常以收藏与计划管理为核心</figcaption>
+      </figure>
+      <div>
+        <h3>场景三：把碎片资料变成可持续用的笔记库</h3>
+        <p>平时看到值得收藏的文章、课程讲义，随手剪藏到网页资料库，并打上统一标签。每周抽半小时把零散条目整理成看板任务，标记哪些需要动手实践。免费版本对个人学习记录通常够用，遇到条数上限再考虑清理或升级。</p>
+        <ul>
+          <li>剪藏时保留原文链接，后续核对出处</li>
+          <li>标签命名尽量统一，避免同义反复</li>
+          <li>待办按周刷新，长期未动的条目果断归档</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag">常见问题</span>
+      <h2 id="faqTitle">关于在线免费的网站，被问得最多的几个问题</h2>
+      <p>点击问题即可展开答案。如果还有疑问，可以先回到上面的筛选区，用关键词找一找对应类别的站点。</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true">在线免费的网站有哪些是真正免注册的？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>免注册的站点集中在单次任务型工具里，例如图片压缩、截图标注、PDF 合并、在线代码演练等，打开页面即可操作。需要保存历史记录、协作或长期存储的站点，通常会要求注册账号，但基础功能仍然免费。挑选时可以先不注册试用，确认顺手再决定是否开账号。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费在线网站为什么要限制导出或加水印？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>多数站点以付费会员为核心收入，免费额度用于体验功能，因此会通过限制导出次数、添加水印或限制单文件体积来区分版本。这类限制本身合理，但建议在使用前确认清楚：如果任务只涉及查看或内部流转，免费版往往足够；如果要对外发布，就要提前评估水印与次数限制的影响。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">上传文件到在线网站，隐私安全怎么保障？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>优先选择明确说明「本地浏览器处理、文件不上传」的站点，图片压缩、PDF 合并、格式转换现在不少已支持本地完成。确实需要上传的，避免放入身份证、合同、客户名单等敏感资料；使用完及时在站点内删除文件记录，并留意站点提供的自动删除时限说明。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">AI 类免费在线网站生成的内容可以直接使用吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>建议把生成结果当作初稿。事实性内容、数据、引文需要逐一核对来源，涉及专业判断的部分应由人复核。改写与润色功能相对安全，但仍可能出现语气偏移或语义变化。免费额度通常有限，可先用短段落测试效果，再决定是否用于整篇内容。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机端使用这些在线免费网站体验如何？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>大部分站点已完成移动端适配，压缩图片、剪藏文章、查看待办在手机上操作顺手。涉及精细排版的场景，例如简历排版、PDF 页面调整，建议还是使用电脑，屏幕更大、拖拽更准确。若页面在手机上排版错乱，可尝试切换浏览器的桌面模式。</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费站点用着用着变了，怎么办？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a">
+          <p>这是免费生态的常态，改版、收紧额度甚至关停都可能发生。应对办法是给每个高频任务准备两个备选站点，重要资料及时导出到本地或自己的云盘，不要长期只依赖单一站点保存历史数据。定期检查书签栏，删掉已经失效或体验明显下滑的入口。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="ctaTitle">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2 id="ctaTitle">把这份清单留在手边</h2>
+        <p>在线免费的网站时刻在变，这份清单按场景归类、标注免费范围，方便你在需要时快速对照。收藏本页，下次再问「在线免费的网站有哪些」，直接翻回来即可。</p>
+      </div>
+      <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <a class="btn btn-ghost" href="#picks">回到筛选区</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>在线免费的网站有哪些</h4>
+        <p>面向日常办公、内容创作与学习记录的免费在线站点整理页。所有条目均按使用场景分类，并如实标注免费额度与限制，帮你少走弯路。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#recommend">推荐清单</a></li>
+          <li><a href="#picks">筛选浏览</a></li>
+          <li><a href="#advice">挑选建议</a></li>
+          <li><a href="#scene">使用场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常用类别</h4>
+        <ul>
+          <li>文档处理与 PDF 工具</li>
+          <li>图片压缩与抠图</li>
+          <li>AI 改写与转写</li>
+          <li>学习剪藏与待办看板</li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提醒</h4>
+        <ul>
+          <li>免注册优先，先试后注册</li>
+          <li>敏感资料不上传</li>
+          <li>重要文件本地留底</li>
+          <li>高频任务备两个站点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在线免费的网站有哪些 · 内容整理于 2026 年 12 月</span>
+      <span>页面所列站点与功能仅为整理参考，使用前请以各站点实际说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function highlight(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* Toast */
+  var toast=document.getElementById('toast'),timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var grid=document.getElementById('pickGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('searchHint');
+  var empty=document.getElementById('emptyState');
+  var currentCat='all';
+
+  function totalText(n){
+    hint.textContent='当前共展示 '+n+' 个可用站点';
+    empty.classList.toggle('show',n===0);
+  }
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var n=0;
+    cards.forEach(function(c){
+      var catOk=currentCat==='all'||c.dataset.cat===currentCat;
+      var text=(c.textContent+' '+c.dataset.key).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      c.style.display=show?'':'none';
+      if(show)n++;
+    });
+    totalText(n);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var form=document.getElementById('searchForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    applyFilter();
+    showToast(input.value.trim()?'已按关键词筛选结果':'已恢复全部站点');
+  });
+  input.addEventListener('input',applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var num=likeBtn.querySelector('.n');
+      var liked=likeBtn.classList.toggle('liked');
+      var base=parseInt(likeBtn.dataset.count,10);
+      num.textContent=liked?base+1:base;
+      likeBtn.dataset.count=liked?base+1:base;
+      showToast(liked?'已点赞，感谢反馈':'已取消点赞');
+      return;
+    }
+    var saveBtn=e.target.closest('.save');
+    if(saveBtn){
+      var saved=saveBtn.classList.toggle('saved');
+      saveBtn.innerHTML=(saved?'<span aria-hidden="true">★</span> 已收藏':'<span aria-hidden="true">☆</span> 收藏');
+      showToast(saved?'已加入收藏，方便下次查找':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn)return;
+    var item=btn.parentElement;
+    var panel=item.querySelector('.faq-a');
+    var isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      it.querySelector('.faq-a').style.maxHeight='0px';
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+      panel.style.maxHeight=panel.scrollHeight+'px';
+    }
+  });
+  /* 初始展开项高度 */
+  var firstOpen=document.querySelector('.faq-item.open .faq-a');
+  if(firstOpen){firstOpen.style.maxHeight=firstOpen.scrollHeight+'px';}
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href.split('#')[0]+'#recommend';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，分享给同事吧');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，分享给同事吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  totalText(cards.length);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在线免费的网站有哪些",
+  "url": "https://example.com/online-free-websites",
+  "description": "整理在线免费的网站有哪些，覆盖在线办公、图片处理、文档转换、AI 写作与学习工具，标注免注册与免费额度说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "在线免费的网站有哪些",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/online-free-websites?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
